@@ -1,0 +1,26 @@
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore dependency directories
+node_modules/
+
+# Ignore build output
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+
+# Ignore logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Ignore IDE/editor settings
+.vscode/
+.idea/
+
+# Keep HTML, CSS and image source files tracked
+# (No ignore rules needed for *.html, *.css, *.png, *.jpg, *.jpeg, *.gif, *.svg)
